@@ -1,0 +1,48 @@
+.container {
+    width: 550px;
+    height: 700px;
+    border: 1px solid gray;
+    background-color: white;
+    border-radius: 12px;
+    padding: 40px 0 40px 0;
+}
+
+.container img {
+    width: 450px;
+    height: 450px;
+    gap: 100px;
+    border: 1px solid rgb(197, 192, 192);
+}
+
+.box {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.card h2 {
+    font-size: 30px;
+}
+
+.card {
+    display: flex;
+    justify-content: space-between;
+}
+
+.ppp {
+    font-size: 25px;
+    color: red;
+    margin-right: 10px;
+}
+
+.buttn {
+    background-color: rgb(83, 83, 109);
+    padding: 20px 80px;
+    color: white;
+    font-size: 25px;
+}
+
+.buttn:hover {
+    background-color: #fff;
+    color: rgb(83, 83, 109) ;
+}
